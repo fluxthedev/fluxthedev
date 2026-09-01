@@ -31,8 +31,8 @@ reusable components, and automated testing.
 ## Tech
 
 **Frontend:** React, Vue 3, TypeScript, JavaScript, Next.js  
-**Backend:** PHP, Laravel, Lumen, Node.js  
-**Data:** MySQL, MongoDB, SQLite  
+**Backend:** PHP, Laravel, Node.js  
+**Data:** MySQL, MongoDB
 **Tools:** Git, GitHub, Docker, Vitest, Tailwind CSS
 
 ## Currently
